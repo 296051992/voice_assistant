@@ -1,0 +1,23 @@
+# Audio (PyAudio 需要单独安装)
+# pyaudio>=0.2.13
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# STT (Speech-to-Text)
+SpeechRecognition>=3.10.0
+vosk>=0.3.45  # 离线语音识别 (可选)
+
+# TTS (Text-to-Speech)
+pyttsx3>=2.90  # 离线 TTS
+# 或 gTTS>=2.3.0  # 在线 TTS (需要网络)
+
+# OLED Display
+luma.oled>=3.11.0
+pillow>=10.0.0
+
+# Agent/LLM (可选，根据实际使用)
+requests>=2.31.0
+openai>=1.0.0  # 如果使用 OpenAI API
+
+# Utils
+python-dotenv>=1.0.0
